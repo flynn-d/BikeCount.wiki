@@ -1,0 +1,8 @@
+## Find bike counter APIs
+
+[Ottowa](http://data.ottawa.ca/dataset/bicycle-trip-counters-automated/resource/3a055ef9-58b6-481e-99a9-a588ccdd0ad2)
+
+
+[Open Data Network](https://www.opendatanetwork.com/search?q=bicycle+count)
+
+[Eco-counter repo to check out](https://github.com/derhuerst/eco-counter-organisations)

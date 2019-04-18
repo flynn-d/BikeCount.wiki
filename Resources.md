@@ -14,3 +14,5 @@
 [Bicycle Trends page](https://www.cambridgema.gov/CDD/Transportation/gettingaroundcambridge/bybike/biketrends) from City of Cambridge for context
 
 [Nice visuals from City of Cambridge](https://www.cambridgema.gov/~/media/Files/CDD/Transportation/Bike/EcoCounter_Trends.pdf?la=en) about these data
+
+[One more visual from Cambridge](https://www.cambridgema.gov/~/media/Files/CDD/Transportation/Bike/Data%20Poster%2020150618.pdf?la=en) showing trends from traditional bike counts

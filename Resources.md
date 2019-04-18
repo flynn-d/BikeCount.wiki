@@ -2,6 +2,8 @@
 
 [City of Cambridge counter on Broadway (source for this project so far)](https://data.cambridgema.gov/dataset/Eco-Totem-Broadway-Bicycle-Counts-by-Date/9yzv-hx4u)
 
+[Bicycle Trends page](https://www.cambridgema.gov/CDD/Transportation/gettingaroundcambridge/bybike/biketrends) from City of Cambridge for context
+
 [Ottowa](http://data.ottawa.ca/dataset/bicycle-trip-counters-automated/resource/3a055ef9-58b6-481e-99a9-a588ccdd0ad2)
 
 

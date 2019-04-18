@@ -4,6 +4,8 @@
 
 [Bicycle Trends page](https://www.cambridgema.gov/CDD/Transportation/gettingaroundcambridge/bybike/biketrends) from City of Cambridge for context
 
+[Nice visuals from City of Cambridge](https://www.cambridgema.gov/~/media/Files/CDD/Transportation/Bike/EcoCounter_Trends.pdf?la=en) about these data
+
 [Ottowa](http://data.ottawa.ca/dataset/bicycle-trip-counters-automated/resource/3a055ef9-58b6-481e-99a9-a588ccdd0ad2)
 
 

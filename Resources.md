@@ -6,11 +6,13 @@
 
 [Ottowa (2016 only?)](http://data.ottawa.ca/dataset/bicycle-trip-counters-automated/resource/3a055ef9-58b6-481e-99a9-a588ccdd0ad2)
 
-[Edmonton API](https://dev.socrata.com/foundry/data.edmonton.ca/tq23-qn4m)
+[Edmonton API](https://dev.socrata.com/foundry/data.edmonton.ca/tq23-qn4m) - Has multiple counters
 
 [Seattle Freemont Bridge API](https://dev.socrata.com/foundry/data.seattle.gov/65db-xm6k)
 
-[Seattle NW 58th St Greenway at 22nd Ave](https://dev.socrata.com/foundry/data.seattle.gov/47yq-6ugv)
+[Seattle NW 58th St Greenway at 22nd Ave API](https://dev.socrata.com/foundry/data.seattle.gov/47yq-6ugv)
+
+[Seattle Spokane St Bridge API](https://dev.socrata.com/foundry/data.seattle.gov/upms-nr8w)
 
 [Open Data Network](https://www.opendatanetwork.com/search?q=bicycle+count)
 

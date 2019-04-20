@@ -10,6 +10,8 @@
 
 [Seattle Freemont Bridge API](https://dev.socrata.com/foundry/data.seattle.gov/65db-xm6k)
 
+[Seattle NW 58th St Greenway at 22nd Ave](https://dev.socrata.com/foundry/data.seattle.gov/47yq-6ugv)
+
 [Open Data Network](https://www.opendatanetwork.com/search?q=bicycle+count)
 
 [Eco-counter repo to check out](https://github.com/derhuerst/eco-counter-organisations)

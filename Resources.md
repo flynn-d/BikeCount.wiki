@@ -16,3 +16,9 @@
 [Nice visuals from City of Cambridge](https://www.cambridgema.gov/~/media/Files/CDD/Transportation/Bike/EcoCounter_Trends.pdf?la=en) about these data
 
 [One more visual from Cambridge](https://www.cambridgema.gov/~/media/Files/CDD/Transportation/Bike/Data%20Poster%2020150618.pdf?la=en) showing trends from traditional bike counts
+
+## Use cases
+
+[Eco-Compteur visualization dashboard](https://www.eco-compteur.com/en/produits/eco-visio-range/eco-visio-5/)
+
+[Eco-Compteur weather module](https://www.eco-compteur.com/en/produits/eco-visio-range/eco-visio-weather-module/)

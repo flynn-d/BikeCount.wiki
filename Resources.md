@@ -23,3 +23,8 @@
 [Eco-Compteur visualization dashboard](https://www.eco-compteur.com/en/produits/eco-visio-range/eco-visio-5/)
 
 [Eco-Compteur weather module](https://www.eco-compteur.com/en/produits/eco-visio-range/eco-visio-weather-module/)
+
+
+## Crash data
+
+[City of Somerville, MA](https://data.somervillema.gov/Public-Safety/Motor-Vehicle-Crash-Reports/ezmv-8wys)

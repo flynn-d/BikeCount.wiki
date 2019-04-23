@@ -7,7 +7,9 @@
 
 ## Modeling
 
-- Call darksky API to get forecast
+- Call DarkSky API to get forecast -- now implemented
+    + This requires a file `DarkSky_Key.txt` to be present in a directory called `keys` at one level above the current working directory. Get your key here: https://darksky.net/dev. The content of the file is expected to be only the 32-digit key provided by DarkSky, with no other characters. Keep this key to yourself.
+
 - Use month, day of week, hour of day, and weather to generate bike count forecasts for
   + Next hour
   + Next day
